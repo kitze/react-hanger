@@ -96,30 +96,30 @@ A collection of useful React hooks
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://postiz.com/?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/50b4a915f9c47b5328b97281/b08730d86b240100fd72d42b828923856d14d82d50eb5698b99cf8e2ca125288.webp" width="40" alt="Postiz logo"></a><br>
-      <strong><a href="https://postiz.com/?ref=kitze%2Freact-hanger">Postiz</a></strong><br>
+      <a href="https://postiz.com?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/50b4a915f9c47b5328b97281/b08730d86b240100fd72d42b828923856d14d82d50eb5698b99cf8e2ca125288.webp" width="40" alt="Postiz logo"></a><br>
+      <strong><a href="https://postiz.com?ref=kitze%2Freact-hanger">Postiz</a></strong><br>
       Agentic social scheduler for GIFs!
     </td>
     <td width="33%" valign="top">
-      <a href="https://screenshotone.com/?ref=kitze%2Freact-hanger"><img src="https://screenshotone.com/logo.png" width="40" alt="ScreenshotOne logo"></a><br>
-      <strong><a href="https://screenshotone.com/?ref=kitze%2Freact-hanger">ScreenshotOne</a></strong><br>
+      <a href="https://screenshotone.com?ref=kitze%2Freact-hanger"><img src="https://screenshotone.com/logo.png" width="40" alt="ScreenshotOne logo"></a><br>
+      <strong><a href="https://screenshotone.com?ref=kitze%2Freact-hanger">ScreenshotOne</a></strong><br>
       The best screenshot API for developers and agents
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.ether.fi/ai-connector?utm_source=kitze&amp;utm_medium=sponsorship&amp;utm_campaign=ai_connector&amp;utm_content=sponsor_slot&amp;ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/etherfi.png" width="40" alt="ether.fi logo"></a><br>
-      <strong><a href="https://www.ether.fi/ai-connector?utm_source=kitze&amp;utm_medium=sponsorship&amp;utm_campaign=ai_connector&amp;utm_content=sponsor_slot&amp;ref=kitze%2Freact-hanger">ether.fi</a></strong><br>
+      <a href="https://www.ether.fi/ai-connector?ref=kitze%2Freact-hanger&amp;utm_campaign=ai_connector&amp;utm_content=sponsor_slot&amp;utm_medium=sponsorship&amp;utm_source=kitze"><img src="https://media.gifs.so/sponsors/kitze-io/etherfi.png" width="40" alt="ether.fi logo"></a><br>
+      <strong><a href="https://www.ether.fi/ai-connector?ref=kitze%2Freact-hanger&amp;utm_campaign=ai_connector&amp;utm_content=sponsor_slot&amp;utm_medium=sponsorship&amp;utm_source=kitze">ether.fi</a></strong><br>
       a neobank with a built in ai-connector, build your own frontend to your finance with claude, chatgpt or your LLM of choice! Feedback always welcome!
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://openprose.ai/?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/openprose.png" width="40" alt="OpenProse logo"></a><br>
-      <strong><a href="https://openprose.ai/?ref=kitze%2Freact-hanger">OpenProse</a></strong><br>
+      <a href="https://openprose.ai?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/openprose.png" width="40" alt="OpenProse logo"></a><br>
+      <strong><a href="https://openprose.ai?ref=kitze%2Freact-hanger">OpenProse</a></strong><br>
       Reliable, event-driven multiagent workflows — in Markdown.
     </td>
     <td width="33%" valign="top">
-      <a href="https://opentweet.io/?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/opentweet.png" width="40" alt="OpenTweet logo"></a><br>
-      <strong><a href="https://opentweet.io/?ref=kitze%2Freact-hanger">OpenTweet</a></strong><br>
+      <a href="https://opentweet.io?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/opentweet.png" width="40" alt="OpenTweet logo"></a><br>
+      <strong><a href="https://opentweet.io?ref=kitze%2Freact-hanger">OpenTweet</a></strong><br>
       Agentic X (Twitter) autopilot.
     </td>
     <td width="33%" valign="top">
@@ -152,8 +152,8 @@ A collection of useful React hooks
       AI influencer generator: create a realistic influencer from traits or your photos, then make photos, talking videos and UGC ads with the same face every time.
     </td>
     <td width="33%" valign="top">
-      <a href="https://pluginboard.ai/?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/pluginboard.png" width="40" alt="Pluginboard logo"></a><br>
-      <strong><a href="https://pluginboard.ai/?ref=kitze%2Freact-hanger">Pluginboard</a></strong><br>
+      <a href="https://pluginboard.ai?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/pluginboard.png" width="40" alt="Pluginboard logo"></a><br>
+      <strong><a href="https://pluginboard.ai?ref=kitze%2Freact-hanger">Pluginboard</a></strong><br>
       Find the right plugins for your AI agents. Plugins, skills and step-by-step recipes for Claude, ChatGPT, Grokbot, Muse, Gemini and more.
     </td>
     <td width="33%" valign="top">
@@ -164,18 +164,18 @@ A collection of useful React hooks
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://linkdr.com/?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/linkdr.png" width="40" alt="LinkDR logo"></a><br>
-      <strong><a href="https://linkdr.com/?ref=kitze%2Freact-hanger">LinkDR</a></strong><br>
+      <a href="https://linkdr.com?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/linkdr.png" width="40" alt="LinkDR logo"></a><br>
+      <strong><a href="https://linkdr.com?ref=kitze%2Freact-hanger">LinkDR</a></strong><br>
       Link building that works: real backlinks from hundreds of high-DR sites, done for you or self-serve.
     </td>
     <td width="33%" valign="top">
-      <a href="https://synteq.com/?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/synteq.png" width="40" alt="Synteq logo"></a><br>
-      <strong><a href="https://synteq.com/?ref=kitze%2Freact-hanger">Synteq</a></strong><br>
+      <a href="https://synteq.com?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/synteq.png" width="40" alt="Synteq logo"></a><br>
+      <strong><a href="https://synteq.com?ref=kitze%2Freact-hanger">Synteq</a></strong><br>
       The cloud, built for developers.
     </td>
     <td width="33%" valign="top">
-      <a href="https://kraken.io/?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/kraken-io.png" width="40" alt="Kraken.io logo"></a><br>
-      <strong><a href="https://kraken.io/?ref=kitze%2Freact-hanger">Kraken.io</a></strong><br>
+      <a href="https://kraken.io?ref=kitze%2Freact-hanger"><img src="https://media.gifs.so/sponsors/kitze-io/kraken-io.png" width="40" alt="Kraken.io logo"></a><br>
+      <strong><a href="https://kraken.io?ref=kitze%2Freact-hanger">Kraken.io</a></strong><br>
       We optimize your images, to save you bandwidth, make your websites faster, make your customers less frustrated, and reduce your CDN costs.
     </td>
   </tr>
