@@ -135,22 +135,17 @@ A collection of useful React hooks
       Hack yourself before the bad guys do. Open source (70k+ stars on Github)
     </td>
     <td width="33%" valign="top">
-      <a href="https://pluginboard.ai?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io"><img src="https://media.gifs.so/sponsors/kitze-io/pluginboard.png" width="40" alt="Pluginboard logo"></a><br>
-      <strong><a href="https://pluginboard.ai?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io">Pluginboard</a></strong><br>
-      Find the right plugins for your AI agents. Plugins, skills and step-by-step recipes for Claude, ChatGPT, Grokbot, Muse, Gemini and more.
-    </td>
-    <td width="33%" valign="top">
       <a href="https://file.cafe/?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io"><img src="https://file.cafe/brand/icon-512.png" width="40" alt="file.cafe logo"></a><br>
       <strong><a href="https://file.cafe/?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io">file.cafe</a></strong><br>
       Free, instant file sharing.
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://linkdr.com?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io"><img src="https://media.gifs.so/sponsors/kitze-io/linkdr.png" width="40" alt="LinkDR logo"></a><br>
       <strong><a href="https://linkdr.com?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io">LinkDR</a></strong><br>
       Link building that works: real backlinks from hundreds of high-DR sites, done for you or self-serve.
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://synteq.com?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io"><img src="https://media.gifs.so/sponsors/kitze-io/synteq.png" width="40" alt="Synteq logo"></a><br>
       <strong><a href="https://synteq.com?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io">Synteq</a></strong><br>
@@ -161,14 +156,14 @@ A collection of useful React hooks
       <strong><a href="https://kraken.io?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io">Kraken.io</a></strong><br>
       We optimize your images, to save you bandwidth, make your websites faster, make your customers less frustrated, and reduce your CDN costs.
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://www.canopyapi.co/?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io"><img src="https://raw.githubusercontent.com/canopy-api/canopy-api-mcp/main/assets/chatgpt/directory-logo-dark.png" width="40" alt="Canopy API logo"></a><br>
       <strong><a href="https://www.canopyapi.co/?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io">Canopy API</a></strong><br>
       Give AI agents live Amazon product data: search, prices, offers, deals, and sales estimates through one MCP server.
     </td>
-    <td width="67%" colspan="2" valign="top">
+  </tr>
+  <tr>
+    <td width="100%" colspan="3" valign="top">
       <strong><a href="https://www.kitze.io/sponsors?ref=kitze%2Freact-hanger">Your product here</a></strong><br>
       Reach developers in every kitze repo.
     </td>
