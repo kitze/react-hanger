@@ -152,18 +152,11 @@ A collection of useful React hooks
       The cloud, built for developers.
     </td>
     <td width="33%" valign="top">
-      <a href="https://kraken.io?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io"><img src="https://media.gifs.so/sponsors/kitze-io/kraken-io.png" width="40" alt="Kraken.io logo"></a><br>
-      <strong><a href="https://kraken.io?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io">Kraken.io</a></strong><br>
-      We optimize your images, to save you bandwidth, make your websites faster, make your customers less frustrated, and reduce your CDN costs.
-    </td>
-    <td width="33%" valign="top">
       <a href="https://www.canopyapi.co/?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io"><img src="https://raw.githubusercontent.com/canopy-api/canopy-api-mcp/main/assets/chatgpt/directory-logo-dark.png" width="40" alt="Canopy API logo"></a><br>
       <strong><a href="https://www.canopyapi.co/?ref=kitze%2Freact-hanger&amp;utm_medium=sponsor&amp;utm_source=kitze.io">Canopy API</a></strong><br>
       Give AI agents live Amazon product data: search, prices, offers, deals, and sales estimates through one MCP server.
     </td>
-  </tr>
-  <tr>
-    <td width="100%" colspan="3" valign="top">
+    <td width="33%" valign="top">
       <strong><a href="https://www.kitze.io/sponsors?ref=kitze%2Freact-hanger">Your product here</a></strong><br>
       Reach developers in every kitze repo.
     </td>
